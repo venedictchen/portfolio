@@ -3,6 +3,7 @@ import { Geist } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
 import { Toaster } from "sonner";
+import { Clarity } from "@/components/core/elements/clarity";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -51,7 +52,9 @@ export default function RootLayout({
         <Toaster position="top-center" />
         {children}
         <Analytics />
+        <Clarity />
       </body>
     </html>
   );
 }
+
